@@ -1,0 +1,42 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.9.1
+2 info using node@v22.23.5
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/public/.npmrc
+5 silly config load:file:/etc/npmrc
+6 verbose title npm install react-photo-album
+7 verbose argv "install" "react-photo-album"
+8 verbose logfile logs-max:10 dir:/public/.npm/_logs/2026-11-19T05_55_17_319Z-
+9 verbose logfile /public/.npm/_logs/2026-11-19T05_55_17_319Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 silly idealTree buildDeps
+13 silly fetch manifest react-photo-album@*
+14 silly packumentCache full:https://registry.npmjs.org/react-photo-album cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/react-photo-album 888ms (cache miss)
+16 silly packumentCache full:https://registry.npmjs.org/react-photo-album set size:undefined disposed:false
+17 silly fetch manifest @types/react@^18 || ^19
+18 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/@types%2freact 284ms (cache miss)
+20 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+21 silly fetch manifest react@^18 || ^19
+22 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+23 http fetch GET 200 https://registry.npmjs.org/react 690ms (cache miss)
+24 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+25 silly placeDep ROOT react-photo-album@3.6.2 OK for:  want: *
+26 silly placeDep ROOT react@19.3.1 OK for: react-photo-album@3.6.2 want: ^18 || ^19
+27 silly reify moves {}
+28 http cache react@https://registry.npmjs.org/react/-/react-19.3.1.tgz 1ms (cache hit)
+29 http cache react-photo-album@https://registry.npmjs.org/react-photo-album/-/react-photo-album-3.6.2.tgz 0ms (cache hit)
+30 silly tarball no local data for react@https://registry.npmjs.org/react/-/react-19.3.1.tgz. Extracting by manifest.
+31 silly tarball no local data for react-photo-album@https://registry.npmjs.org/react-photo-album/-/react-photo-album-3.6.2.tgz. Extracting by manifest.
+32 http fetch GET 200 https://registry.npmjs.org/react/-/react-19.3.1.tgz 255ms (cache miss)
+33 http fetch GET 200 https://registry.npmjs.org/react-photo-album/-/react-photo-album-3.6.2.tgz 314ms (cache miss)
+34 silly ADD node_modules/react
+35 silly ADD node_modules/react-photo-album
+36 verbose cwd /public
+37 verbose os Linux 5.4.210-android12-9-667307-gd9b32e55273a-ab372
+38 verbose node v22.23.5
+39 verbose npm  v10.9.1
+40 verbose exit 0
+41 info ok
